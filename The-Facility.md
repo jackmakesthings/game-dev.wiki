@@ -1,5 +1,3 @@
-Designing robots
-
-Making robots
-
-Studying robots
+- Designing robots
+- Making robots
+- Studying robots
