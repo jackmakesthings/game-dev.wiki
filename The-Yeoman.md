@@ -1,0 +1,1 @@
+Email interface with a personality. Think Skeets or EDI.
