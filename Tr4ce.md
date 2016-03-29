@@ -1,1 +1,0 @@
-Our hero! (Fill this out.)
