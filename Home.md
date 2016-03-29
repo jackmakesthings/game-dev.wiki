@@ -10,7 +10,8 @@ Real content coming soon, but for now this is a good stashbox for writing and da
 ## Characters
 ### Synthetic
 - [Trace](https://github.com/jackmakesthings/game-dev/wiki/Tr4ce)
-- [GENE (I/II)](https://github.com/jackmakesthings/game-dev/wiki/GENE)
+- [Gene](https://github.com/jackmakesthings/game-dev/wiki/Gene)
+- [Gene II](https://github.com/jackmakesthings/game-dev/wiki/Gene-II)
 - [Yeoman](https://github.com/jackmakesthings/game-dev/wiki/The-Yeoman)
 
 ### Human
