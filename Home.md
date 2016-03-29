@@ -1,3 +1,5 @@
+
+***
 # return False;
 _Where do we put our trust?_
 
@@ -7,19 +9,19 @@ Real content coming soon, but for now this is a good stashbox for writing and da
 
 ## Characters
 ### Synthetic
-- Tr4ce
-- GENE (I/II)
-- Yeoman
+- [Tr4ce](https://github.com/jackmakesthings/game-dev/wiki/Tr4ce)
+- [GENE (I/II)](https://github.com/jackmakesthings/game-dev/wiki/GENE)
+- [Yeoman](https://github.com/jackmakesthings/game-dev/wiki/The-Yeoman)
 
 ### Human
-- The Engineer
-- The Programmer
-- The Doctor
-- The Boss
-- Skippy, from IT The Colleague
+- [The Engineer](https://github.com/jackmakesthings/game-dev/wiki/The-Engineer)
+- [The Programmer](https://github.com/jackmakesthings/game-dev/wiki/The-Programmer)
+- [The Doctor](https://github.com/jackmakesthings/game-dev/wiki/The-Doctor)
+- [The Boss](https://github.com/jackmakesthings/game-dev/wiki/The-Boss)
+- Skippy, from IT (The Colleague)
 
 ### Minor/One-off
-- The opportunist (synth) and its supervisor (human) - see #58
+- [The opportunist (synth)](https://github.com/jackmakesthings/game-dev/issues/60) and its [supervisor (human)](https://github.com/jackmakesthings/game-dev/issues/59) ([Gaming the System](https://github.com/jackmakesthings/game-dev/issues/58))
 - The wallflower (human)
 
 
@@ -28,7 +30,7 @@ Real content coming soon, but for now this is a good stashbox for writing and da
 
 ## Quests & Tasks
 - Startup Diagnostic
-- Gaming the System (#58)
+- [Gaming the System](https://github.com/jackmakesthings/game-dev/issues/58)
 
 
 
