@@ -38,5 +38,6 @@ Real content coming soon, but for now this is a good stashbox for writing and da
 
 ## Locations & Settings
 - [The Facility](https://github.com/jackmakesthings/game-dev/wiki/The-Facility)
+- [IT Lab](https://github.com/jackmakesthings/game-dev/wiki/IT-Lab)
 
 ## Puzzles & Mechanics
