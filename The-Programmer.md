@@ -1,3 +1,4 @@
 - Senior Roboticist
 - Expert in AI
 - Project lead on [Gene II](https://github.com/jackmakesthings/game-dev/wiki/Gene-II)
+- Idealistic, dreams of creating artificial lifeforms
