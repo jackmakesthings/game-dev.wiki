@@ -6,10 +6,12 @@
 - Diagnose
 - Repair
 - Assemble
+
 ###Advanced
 - Design
 - Repurpose
 - Construct
+
 ###MAX
 - ?
 ##Software
@@ -23,6 +25,7 @@
 - Execute
 ###MAX
 - Admin Privileges
+
 ##Social
 ###Simple
 - Inform
@@ -34,6 +37,7 @@
 - Influence
 ###MAX
 - Reputation
+
 ##False
 ###Simple
 ###Advanced
