@@ -2,6 +2,7 @@
 - Lobby/entrance
 - Office space
 - Amenities (restrooms, kitchen, break room, etc.)
+- Security
 - ELEVATORS
 
 ##Labs
@@ -15,3 +16,4 @@
 - Peripheral/supporting technology (mainframes, servers, etc.)
 - [Gene](https://github.com/jackmakesthings/game-dev/wiki/Gene)
 - Factory for manufacturing/shipping robot platforms
+- Deep storage
