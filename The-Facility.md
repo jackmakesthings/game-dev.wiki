@@ -16,5 +16,5 @@
 - [IT Lab](https://github.com/jackmakesthings/game-dev/wiki/IT-Lab)
 - Peripheral/supporting technology (mainframes, servers, etc.)
 - [Gene](https://github.com/jackmakesthings/game-dev/wiki/Gene)
-- Factory for manufacturing/shipping robot platforms
+- Factory for manufacturing/shipping robots
 - Deep storage
