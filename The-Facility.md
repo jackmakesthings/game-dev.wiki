@@ -1,12 +1,17 @@
-###Designing robots
-- Robot platforms
-- AI programming
-- Peripheral technology (mainframes, servers, networks, etc.)
+##Human Spaces
+- Lobby/entrance
+- Office space
+- Amenities (restrooms, kitchen, break room, etc.)
+- ELEVATORS
 
-###Making robots
-- Factory factory factory
-
-###Studying robots
+##Labs
+- R&D
+- AI
+- Designing prototypes
 - Robopsychology
-- Robo-ethics
-- Prototyping and experimentation
+- [Gene II](https://github.com/jackmakesthings/game-dev/wiki/Gene-II)
+
+##Sub-levels
+- Peripheral/supporting technology (mainframes, servers, etc.)
+- [Gene](https://github.com/jackmakesthings/game-dev/wiki/Gene)
+- Factory for manufacturing/shipping robot platforms
