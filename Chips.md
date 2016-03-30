@@ -1,0 +1,4 @@
+- Currency
+- Rewarded to robots for successfully completed tasks
+- Used by robots to obtain upgrades
+- Designed to fuel cycle of self-improvement and efficient resource allocation
