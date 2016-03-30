@@ -45,3 +45,6 @@ Real content coming soon, but for now this is a good stashbox for writing and da
 - [Chips](https://github.com/jackmakesthings/game-dev/wiki/Chips)
 - [Upgrades](https://github.com/jackmakesthings/game-dev/wiki/Upgrades)
 - [Trust](https://github.com/jackmakesthings/game-dev/wiki/Trust)
+
+## Miscellaneous
+- [Unsorted Thoughts](https://github.com/jackmakesthings/game-dev/wiki/Unsorted-Thoughts) 
