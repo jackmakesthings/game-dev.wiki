@@ -1,4 +1,4 @@
-- Globally-tracked variable indicating an individual's level of trust with Trace
+- Indicates an individual's level of trust with Trace
 - Sometimes tracked for whole groups, as reputation
 - More trust = easier lies and favors
 - Earned through cooperation, dependability, honesty
