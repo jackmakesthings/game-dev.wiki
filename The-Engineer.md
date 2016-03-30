@@ -1,1 +1,3 @@
-Engineers.
+- Senior Roboticist
+- Expert in robot design and hardware
+- Project lead on [Gene II](https://github.com/jackmakesthings/game-dev/wiki/Gene-II)
