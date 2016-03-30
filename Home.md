@@ -19,7 +19,7 @@ Real content coming soon, but for now this is a good stashbox for writing and da
 - [The Programmer](https://github.com/jackmakesthings/game-dev/wiki/The-Programmer)
 - [The Doctor](https://github.com/jackmakesthings/game-dev/wiki/The-Doctor)
 - [The Boss](https://github.com/jackmakesthings/game-dev/wiki/The-Boss)
-- Skippy, from IT (The Colleague)
+- [The Colleague](https://github.com/jackmakesthings/game-dev/wiki/The-Colleague)
 
 ### Minor/One-off
 - [The opportunist (synth)](https://github.com/jackmakesthings/game-dev/issues/60) and its [supervisor (human)](https://github.com/jackmakesthings/game-dev/issues/59) ([Gaming the System](https://github.com/jackmakesthings/game-dev/issues/58))
