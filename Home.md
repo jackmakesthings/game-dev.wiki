@@ -30,7 +30,8 @@ Real content coming soon, but for now this is a good stashbox for writing and da
  
 
 ## Quests & Tasks
-- Startup Diagnostic
+- [Main Questline](https://github.com/jackmakesthings/game-dev/wiki/Main-Questline)
+- [Startup Diagnostic](https://github.com/jackmakesthings/game-dev/wiki/Startup-Diagnostic)
 - [Gaming the System](https://github.com/jackmakesthings/game-dev/issues/58)
 
 
