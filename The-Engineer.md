@@ -1,3 +1,4 @@
 - Senior Roboticist
 - Expert in robot design
 - Project lead on [Gene II](https://github.com/jackmakesthings/game-dev/wiki/Gene-II)
+- Pragmatic, focused on utilitarian uses for robots
