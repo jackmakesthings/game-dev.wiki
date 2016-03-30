@@ -1,4 +1,4 @@
 - Currency
 - Rewarded to robots for successfully completed tasks
-- Used by robots to obtain upgrades
+- Used by robots to obtain [upgrades](https://github.com/jackmakesthings/game-dev/wiki/Upgrades)
 - Designed to fuel cycle of self-improvement
