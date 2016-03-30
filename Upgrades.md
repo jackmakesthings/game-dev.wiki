@@ -49,7 +49,16 @@
 ##False
 
 ###Simple
-
+- Lie
+- Hack
+- Break
+ 
 ###Advanced
+- Forge
+- Bypass
+- Lockpick
 
 ###MAX
+- Impersonate
+- Override
+- Sabotage
