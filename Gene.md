@@ -2,3 +2,4 @@
 - Formerly a standard-issue model, was gradually connected and networked with additional hardware, eventually becoming immobilized, but integrated with nearly every major system in the facility.
 - Prime directives include coordinating R&D efforts across multiple teams and directing upgrades to the facility's technology.
 - Self-preserving above all.
+- Could also be classified as a location.  Gene is a set piece.
