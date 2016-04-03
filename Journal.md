@@ -1,0 +1,5 @@
+- An internal log of events Trace keeps in memory
+- Player can reread it from their menu at any time
+- Periodic updates after significant story events
+- Recaps major events and decisions Trace has made
+- Prompts player for role-playing responses, which are appended into the log
