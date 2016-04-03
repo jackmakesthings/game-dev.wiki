@@ -1,0 +1,1 @@
+Introductory mission for [Gene](https://github.com/jackmakesthings/game-dev/wiki/Gene).  Trace is tasked with (unknowingly) setting up the future sabotage of [Gene II](https://github.com/jackmakesthings/game-dev/wiki/Gene-II).
