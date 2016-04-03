@@ -4,7 +4,7 @@
 - [Help the Engineer](https://github.com/jackmakesthings/game-dev/wiki/Help-the-Engineer)
 - [Help the Programmer](https://github.com/jackmakesthings/game-dev/wiki/Help-the-Programmer)
 - [Help Gene](https://github.com/jackmakesthings/game-dev/wiki/Help-Gene)
-- Choose a Project
+- [Choose a Project](https://github.com/jackmakesthings/game-dev/wiki/Choose-a-Project)
 
 ##Act II
 - Develop Gene II Hardware
