@@ -1,0 +1,1 @@
+Trace has to choose which dev team to commit himself to, between [The Engineer](https://github.com/jackmakesthings/game-dev/wiki/The-Engineer), [The Programmer](https://github.com/jackmakesthings/game-dev/wiki/The-Programmer), and [Gene](https://github.com/jackmakesthings/game-dev/wiki/Gene).
