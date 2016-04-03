@@ -1,1 +1,1 @@
-Introductory mission for [The Engineer]((https://github.com/jackmakesthings/game-dev/wiki/The-Engineer).  The issue to be resolved should question how to make a "more useful" robot.
+Introductory mission for [The Engineer](https://github.com/jackmakesthings/game-dev/wiki/The-Engineer).  The issue to be resolved should question how to make a "more useful" robot.
