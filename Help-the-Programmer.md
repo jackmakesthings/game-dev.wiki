@@ -1,0 +1,1 @@
+Introductory mission for [The Programmer](https://github.com/jackmakesthings/game-dev/wiki/The-Programmer).  The issue to be resolved should question how to make a "more human" robot.
