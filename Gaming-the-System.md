@@ -1,16 +1,12 @@
 [Issue Link](https://github.com/jackmakesthings/game-dev/issues/58)
 
-##Part I
-
 ###The Ticket
 Trace receives a trouble ticket requesting assistance from [a human supervisor](https://github.com/jackmakesthings/game-dev/issues/59).  The issue is in a department far from Trace's usual assignments.
 
 ###The Issue
 Upon arriving at the issue, Trace can complete the repair through solving a small, yet challenging, minigame.  If Trace has upgraded their hardware or software protocols, in addition to completing the repair, they also discover the source of the problem: sabotage by [another robot](https://github.com/jackmakesthings/game-dev/issues/60).
 
-##Part II
-
-###Talk to Human first
+###Talk to Human
 Trace reports the successful repair and is rewarded with a small bounty of chips and trust for the task, though the supervisor wonders what happened to the original robot that was supposed to be monitoring this system.
 
 If evidence of the robot's sabotage was found, Trace has the option of sharing it with the supervisor, who demands that Trace locate and retrieve the robot for discipline.
