@@ -11,7 +11,11 @@ Upon arriving at the issue, Trace can complete the repair through solving a smal
 ##Part II
 
 ###Talk to Human first
-blah
+Trace reports the successful repair and is rewarded with a small bounty of chips and trust for the task, though the supervisor wonders what happened to the original robot that was supposed to be monitoring this system.
+
+If evidence of the robot's sabotage was found, Trace has the option of sharing it with the supervisor, who demands that Trace locate and retrieve the robot for discipline.
+
+If Trace did not find the evidence, or chooses not to share it, the supervisor still requests that Trace locates the robot to investigate why they were not at their post.
 
 ###Talk to Robot first
 blah blah
