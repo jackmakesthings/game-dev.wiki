@@ -32,7 +32,7 @@ Real content coming soon, but for now this is a good stashbox for writing and da
 ## Quests & Tasks
 - [Main Questline](https://github.com/jackmakesthings/game-dev/wiki/Main-Questline)
 - [Startup Diagnostic](https://github.com/jackmakesthings/game-dev/wiki/Startup-Diagnostic)
-- [Gaming the System](https://github.com/jackmakesthings/game-dev/wiki/Gaming-the-System) [(Issue)](https://github.com/jackmakesthings/game-dev/issues/58)
+- [Gaming the System](https://github.com/jackmakesthings/game-dev/wiki/Gaming-the-System)
 
 
 
