@@ -6,7 +6,7 @@ return False is being built in Godot Engine. It's architected as a series of sma
 ### Environment
 * Root: `game/systems/environment`
 * Input (click-to-walk) controller: `./_Environment.gd`
-* Template/example scene: './_Environment.tscn`
+* Template/example scene: `./_Environment.tscn`
 
 ### Character
 * Root: `game/systems/character`
