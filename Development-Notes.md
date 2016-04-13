@@ -1,4 +1,4 @@
-## Background.
+## Background
 return False is being built in Godot Engine. It's architected as a series of small component systems, each encapsulated as a script and/or scene base, that assemble to create the full game.
 
 ## Components & Systems
