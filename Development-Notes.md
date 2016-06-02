@@ -4,35 +4,35 @@ return False is being built in Godot Engine. It's architected as a series of sma
 ## Components & Systems
 ### Base
 * Root: `game`
-* Base script: `./main.gd`
-* Base scene: `./main.tscn`
+* Base script: `main.gd`
+* Base scene: `main.tscn`
 
 ### Environment
 * Root: `game/systems/environment`
-* Input (click-to-walk) controller: `./_Environment.gd`
-* Template/example scene: `./_Environment.tscn`
+* Input (click-to-walk) controller: `_Environment.gd`
+* Template/example scene: `_Environment.tscn`
 
 ### Character
 * Root: `game/systems/character`
-* Motion controller: `./_Walker.gd`, extended in the instance scene by `Player.gd`
-* Working player sprites: `./IsometricWalker.tres`
-* Complete scene: `./Player.tscn`
+* Motion controller: `_Walker.gd`, extended in the instance scene by `Player.gd`
+* Working player sprites: `IsometricWalker.tres`
+* Complete scene: `Player.tscn`
 
 ### NPC
 * Root: `game/systems/npc`
-* Base class: `./_NPC.gd`
-* Template/example scene: `./_NPC.tscn`
+* Base class: `_NPC.gd`
+* Template/example scene: `_NPC.tscn`
 * Helpers:
-  * Global NPC manager - `./NPC.Manager.gd` & `./NPC.Manager.tscn`
+  * Global NPC manager - `NPC.Manager.gd` & `NPC.Manager.tscn`
 
 ### Quests & Dialogue Data
 * Root: `game/systems/quests`
-* Base class: `./_Quest.gd`
+* Base class: `_Quest.gd`
   * Source data used to generate quests lives in `game/data`
-* Child 'branch' class: `./_Quest.Branch.gd`
+* Child 'branch' class: `_Quest.Branch.gd`
   * Each quest, on init, will create one of these per involved NPC
 * Helpers:
-  * Global quest manager - `./Quest.Manager.gd` & `./Quest.Manager.tscn`
+  * Global quest manager - `Quest.Manager.gd` & `Quest.Manager.tscn`
 * Other files:
   * `OLD_Quest.gd` - previous implementation, preserved for now as a reference
 
@@ -43,14 +43,14 @@ return False is being built in Godot Engine. It's architected as a series of sma
 
 ### Inventory
 * Root: `game/systems/inventory`
-* Base class: `./Inventory.gd`
-* Item class: `./_Item.gd`
+* Base class: `Inventory.gd`
+* Item class: `_Item.gd`
 * Notes: autoloaded at `/root/inventory`
 
 ### Upgrades
 * Root: `game/systems/upgrades`
-* Base class: `./Upgrades.gd`
-* Example scene: `/.Upgrades.test.tscn`
+* Base class: `Upgrades.gd`
+* Example scene: `Upgrades.test.tscn`
 
 ### Misc.
 * Utility methods: `game/scripts/Utils.gd` (autoloaded at `/root/utils`)
