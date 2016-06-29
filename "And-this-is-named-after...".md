@@ -17,4 +17,4 @@ ENIAC programmers:
 * [Frances Spence](https://en.wikipedia.org/wiki/Frances_Spence)
 * [Adele Goldstine](https://en.wikipedia.org/wiki/Adele_Goldstine)
 
-* [Adele Goldberg](https://en.wikipedia.org/wiki/Adele_Goldberg_(computer_scientist)
+* [Adele Goldberg](https://en.wikipedia.org/wiki/Adele_Goldberg_(computer_scientist))
