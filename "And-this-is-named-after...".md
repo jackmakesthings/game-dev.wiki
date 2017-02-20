@@ -4,6 +4,10 @@ Fictional names are fine too, especially if the characters are from something re
 
 A great starting point: [Wikipedia](https://en.wikipedia.org/wiki/Women_in_computing).
 
+Existing "and this is named after"s:
+* Susan ____, robo-psychologist, named after Dr. Susan Calvin (Asimov)
+* Eddie Gibson, IT buddy, named after William Gibson (cyberpunk author)
+
 The true computer OGs:
 * [Ada Lovelace](https://en.wikipedia.org/wiki/Ada_Lovelace)
 * [Rear Admiral Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper)
@@ -16,5 +20,17 @@ ENIAC programmers:
 * [Jean Bartik](https://en.wikipedia.org/wiki/Jean_Bartik)
 * [Frances Spence](https://en.wikipedia.org/wiki/Frances_Spence)
 * [Adele Goldstine](https://en.wikipedia.org/wiki/Adele_Goldstine)
-
 * [Adele Goldberg](https://en.wikipedia.org/wiki/Adele_Goldberg_(computer_scientist))
+
+The Hidden Figures NASA ladies:
+* Katherine Johnson
+* Dorothea Vaughan
+* Mary Jackson
+
+Robots we have known and/or loved:
+* Tom Servo, Crow, Gypsy, Cambot
+* Bender
+* Johnny 5
+* Wall-E & Eve
+* Legion & EDI
+* HK-47, C3PO, R2D2, etc
