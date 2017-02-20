@@ -42,7 +42,7 @@ Real content coming soon, but for now this is a good stashbox for writing and da
 - [IT Lab](https://github.com/jackmakesthings/game-dev/wiki/IT-Lab)
 
 ## Puzzles & Mechanics
-- [Chips](https://github.com/jackmakesthings/game-dev/wiki/Switch-Game)
+- [Switch Game](https://github.com/jackmakesthings/game-dev/wiki/Switch-Game)
 - [Chips](https://github.com/jackmakesthings/game-dev/wiki/Chips)
 - [Upgrades](https://github.com/jackmakesthings/game-dev/wiki/Upgrades)
 - [Trust](https://github.com/jackmakesthings/game-dev/wiki/Trust)
