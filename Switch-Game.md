@@ -14,8 +14,8 @@ ON when AT LEAST ONE input is ON
 ON when ONLY ONE input is ON
 
 ##Inverters
-Reverses ON/OFF
-Effectively turns AND/OR/XOR into NAND/NOR/XNOR
+* Reverses ON/OFF
+* Effectively turns AND/OR/XOR into NAND/NOR/XNOR
 
 ##Breakers
 ON = FAILURE
